@@ -105,4 +105,4 @@ MIT — see [LICENSE](LICENSE).
 
 ---
 
-Maintained by Bruno, creator of [PasteLift](https://pastelift.com) — paste any plan from this repo into pastelift.com and it becomes a live, trackable log. Free to start.
+Maintained [PasteLift](https://pastelift.com) — paste any plan from this repo into pastelift.com and it becomes a live, trackable log. Free to start.
