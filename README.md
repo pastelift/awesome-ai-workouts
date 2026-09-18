@@ -44,6 +44,7 @@ No fluff. Every prompt is structured to get you a specific, usable plan — not 
 - [Dumbbell Only](prompts/home-workouts.md#2-dumbbell-only) — one pair of dumbbells, full program
 - [Kettlebell Only](prompts/home-workouts.md#3-kettlebell-only) — swings, presses, and carries
 - [Resistance Bands](prompts/home-workouts.md#4-resistance-band-plan) — full-body training with bands
+- [Tai Chi Reset](https://taichi.silentdirectivellc.com/?utm_source=awesome-ai-workouts&utm_medium=resource-directory) — A personalised 4-week gentle tai chi plan you follow in the browser, plus six free full-length guides (chair tai chi, balance after 60, a 5-minute shoulder reset) that need no signup. Paid plan is $4.99 for 14 days, then $19.99 every 4 weeks.
 
 ### Beginner
 
