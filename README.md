@@ -4,6 +4,23 @@ A curated collection of copy-paste prompts for generating workout plans with Cha
 
 No fluff. Every prompt is structured to get you a specific, usable plan — not generic advice.
 
+## Contents
+
+- [How to use](#how-to-use)
+- [Prompts](#prompts)
+  - [Strength](#strength)
+  - [Hypertrophy](#hypertrophy)
+  - [Fat Loss](#fat-loss)
+  - [Running](#running)
+  - [Home Workouts](#home-workouts)
+  - [Beginner](#beginner)
+  - [Mobility & Recovery](#mobility--recovery)
+  - [Guides](#guides)
+  - [Train Like the Greats](#train-like-the-greats)
+- [Sample programs](#sample-programs)
+- [Contributing](#contributing)
+- [License](#license)
+
 ## How to use
 
 1. **Pick a prompt** from the list below and copy it.
@@ -14,52 +31,52 @@ No fluff. Every prompt is structured to get you a specific, usable plan — not 
 
 ### Strength
 
-- [The 5x5 Starter](prompts/strength.md#1-the-5x5-starter) — simple heavy barbell program for beginners
-- [5/3/1-Style 4-Day](prompts/strength.md#2-531-style-4-day) — slow, sustainable strength on the big lifts
-- [Powerbuilding Hybrid](prompts/strength.md#3-powerbuilding-hybrid) — big lifts plus bodybuilding volume
-- [Plateau Breaker](prompts/strength.md#4-plateau-breaker-strength-block) — 6-week block to smash through a stalled lift
+- [The 5x5 Starter](prompts/strength.md#1-the-5x5-starter) - Simple heavy barbell program for beginners.
+- [5/3/1-Style 4-Day](prompts/strength.md#2-531-style-4-day) - Slow, sustainable strength on the big lifts.
+- [Powerbuilding Hybrid](prompts/strength.md#3-powerbuilding-hybrid) - Big lifts plus bodybuilding volume.
+- [Plateau Breaker](prompts/strength.md#4-plateau-breaker-strength-block) - 6-week block to smash through a stalled lift.
 
 ### Hypertrophy
 
-- [Upper/Lower 4-Day](prompts/hypertrophy.md#1-upperlower-4-day) — the workhorse muscle-building split
-- [Push/Pull/Legs 6-Day](prompts/hypertrophy.md#2-pushpulllegs-6-day) — high frequency for experienced lifters
-- [Bro Split 5-Day](prompts/hypertrophy.md#3-bro-split-5-day) — one muscle group per day, maximum pump
-- [Minimalist 3-Day Full Body](prompts/hypertrophy.md#4-minimalist-3-day-full-body) — maximum growth on minimum days
+- [Upper/Lower 4-Day](prompts/hypertrophy.md#1-upperlower-4-day) - The workhorse muscle-building split.
+- [Push/Pull/Legs 6-Day](prompts/hypertrophy.md#2-pushpulllegs-6-day) - High frequency for experienced lifters.
+- [Bro Split 5-Day](prompts/hypertrophy.md#3-bro-split-5-day) - One muscle group per day, maximum pump.
+- [Minimalist 3-Day Full Body](prompts/hypertrophy.md#4-minimalist-3-day-full-body) - Maximum growth on minimum days.
 
 ### Fat Loss
 
-- [Conditioning Circuits](prompts/fat-loss.md#1-conditioning-circuits) — brutal, short metabolic sessions
-- [Walk + Lift Recomposition](prompts/fat-loss.md#2-walk--lift-recomposition) — lose fat without losing muscle
-- [Hotel/Travel Week](prompts/fat-loss.md#3-hoteltravel-minimal-equipment-week) — stay on track with almost no equipment
+- [Conditioning Circuits](prompts/fat-loss.md#1-conditioning-circuits) - Brutal, short metabolic sessions.
+- [Walk + Lift Recomposition](prompts/fat-loss.md#2-walk--lift-recomposition) - Lose fat without losing muscle.
+- [Hotel/Travel Week](prompts/fat-loss.md#3-hoteltravel-minimal-equipment-week) - Stay on track with almost no equipment.
 
 ### Running
 
-- [Couch to 5K](prompts/running.md#1-couch-to-5k) — from zero to 5K in 8 weeks
-- [10K in 8 Weeks](prompts/running.md#2-10k-in-8-weeks) — for runners who can already run 5K
-- [Half-Marathon Base](prompts/running.md#3-half-marathon-12-week-base) — 12-week base-building plan
+- [Couch to 5K](prompts/running.md#1-couch-to-5k) - From zero to 5K in 8 weeks.
+- [10K in 8 Weeks](prompts/running.md#2-10k-in-8-weeks) - For runners who can already run 5K.
+- [Half-Marathon Base](prompts/running.md#3-half-marathon-12-week-base) - 12-week base-building plan.
 
 ### Home Workouts
 
-- [Bodyweight Only](prompts/home-workouts.md#1-bodyweight-only) — zero equipment needed
-- [Dumbbell Only](prompts/home-workouts.md#2-dumbbell-only) — one pair of dumbbells, full program
-- [Kettlebell Only](prompts/home-workouts.md#3-kettlebell-only) — swings, presses, and carries
-- [Resistance Bands](prompts/home-workouts.md#4-resistance-band-plan) — full-body training with bands
+- [Bodyweight Only](prompts/home-workouts.md#1-bodyweight-only) - Zero equipment needed.
+- [Dumbbell Only](prompts/home-workouts.md#2-dumbbell-only) - One pair of dumbbells, full program.
+- [Kettlebell Only](prompts/home-workouts.md#3-kettlebell-only) - Swings, presses, and carries.
+- [Resistance Bands](prompts/home-workouts.md#4-resistance-band-plan) - Full-body training with bands.
 
 ### Beginner
 
-- [First 12 Weeks in the Gym](prompts/beginner.md#1-first-12-weeks-in-the-gym) — learn the basics safely
-- [Returning After a Break](prompts/beginner.md#2-returning-after-a-long-break) — rebuild without hurting yourself
-- [Teen Beginner](prompts/beginner.md#3-teen-beginner) — bodyweight and form focus for young lifters
+- [First 12 Weeks in the Gym](prompts/beginner.md#1-first-12-weeks-in-the-gym) - Learn the basics safely.
+- [Returning After a Break](prompts/beginner.md#2-returning-after-a-long-break) - Rebuild without hurting yourself.
+- [Teen Beginner](prompts/beginner.md#3-teen-beginner) - Bodyweight and form focus for young lifters.
 
 ### Mobility & Recovery
 
-- [10-Min Daily Mobility](prompts/mobility-recovery.md#1-10-minute-daily-mobility-routine) — a routine you'll actually do
-- [Desk-Worker Posture Reset](prompts/mobility-recovery.md#2-desk-worker-posture-reset) — undo 8 hours of sitting
-- [Deload Week](prompts/mobility-recovery.md#3-deload-week-plan) — recover without losing momentum
+- [10-Min Daily Mobility](prompts/mobility-recovery.md#1-10-minute-daily-mobility-routine) - A routine you'll actually do.
+- [Desk-Worker Posture Reset](prompts/mobility-recovery.md#2-desk-worker-posture-reset) - Undo 8 hours of sitting.
+- [Deload Week](prompts/mobility-recovery.md#3-deload-week-plan) - Recover without losing momentum.
 
 ### Guides
 
-- [How to get better workout plans from AI](prompts/prompt-writing-guide.md) — what to tell the AI, how to iterate, and a universal template prompt
+- [How to get better workout plans from AI](prompts/prompt-writing-guide.md) - What to tell the AI, how to iterate, and a universal template prompt.
 
 ### Train Like the Greats
 
