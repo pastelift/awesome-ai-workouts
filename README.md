@@ -12,6 +12,7 @@ No fluff. Every prompt is structured to get you a specific, usable plan — not 
   - [Hypertrophy](#hypertrophy)
   - [Fat Loss](#fat-loss)
   - [Running](#running)
+  - [Hybrid / HYROX](#hybrid--hyrox)
   - [Home Workouts](#home-workouts)
   - [Beginner](#beginner)
   - [Mobility & Recovery](#mobility--recovery)
@@ -54,6 +55,10 @@ No fluff. Every prompt is structured to get you a specific, usable plan — not 
 - [Couch to 5K](prompts/running.md#1-couch-to-5k) - From zero to 5K in 8 weeks.
 - [10K in 8 Weeks](prompts/running.md#2-10k-in-8-weeks) - For runners who can already run 5K.
 - [Half-Marathon Base](prompts/running.md#3-half-marathon-12-week-base) - 12-week base-building plan.
+
+### Hybrid / HYROX
+
+- [HYROX Race-Ready Block](prompts/hybrid.md#1-hyrox-race-ready-block) - 4/8/12-week first-race block rehearsing the eight stations in race order.
 
 ### Home Workouts
 
